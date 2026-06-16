@@ -1,0 +1,73 @@
+Crie uma Landing Page completa, moderna e altamente profissional para um corretor de imóveis. Tecnologias
+
+HTML5 (feito)
+CSS3
+JavaScript Vanilla (sem frameworks)
+Código organizado e comentado
+Totalmente responsivo (Desktop, Tablet e Mobile) Objetivo Captar leads de pessoas interessadas em:
+Casas para Alugar
+Casa de Aluguel
+Casas e Apartamentos
+Casas à Venda
+Apartamento à Venda
+Apartamento para Alugar
+Imóveis Residenciais
+Imóveis em [Cidade da Imobiliária] SEO (MUITO IMPORTANTE) A página deve ser otimizada para ranquear no Google utilizando as palavras-chave:
+casas para alugar
+casa de aluguel
+casas à venda
+apartamento à venda
+apartamento para alugar
+imóveis residenciais
+corretor de imóveis
+imobiliária
+casas e apartamentos
+comprar imóvel
+vender imóvel Implementar:
+Title otimizado
+Meta Description
+Meta Keywords
+Open Graph
+Twitter Cards
+Structured Data Schema.org para Real Estate Agent
+URLs amigáveis (estrutura preparada)
+Hierarquia correta de Heading Tags (H1, H2, H3)
+Imagens com alt tags otimizadas
+Performance otimizada
+Core Web Vitals friendly Identidade Visual Estilo moderno, sofisticado e premium. Inspirações:
+Mercado imobiliário de alto padrão
+Tons de azul escuro
+Branco
+Cinza claro
+Detalhes dourados discretos Visual semelhante a sites modernos de imobiliárias premium. Estrutura da Página Hero Section
+Título forte
+Subtítulo persuasivo
+Botão WhatsApp
+Botão Ver Imóveis
+Imagem moderna de imóvel de alto padrão Exemplo: "Há o imóvel ideal para você e sua família" "Casas, apartamentos e oportunidades exclusivas para compra e aluguel." Seção de Benefícios 4 cards com ícones:
+Atendimento personalizado
+Compra segura
+Imóveis selecionados
+Suporte completo Seção de Imóveis Cards modernos contendo:
+Foto
+Tipo do imóvel
+Bairro
+Valor
+Botão Saiba Mais Criar pelo menos 6 imóveis fictícios para demonstração. Seção Sobre o Corretor Nome: Osmar Soares CRECI: 224077 Texto institucional profissional destacando:
+Experiência
+Transparência
+Atendimento humanizado
+Conhecimento do mercado imobiliário Adicionar foto placeholder. Depoimentos Criar 3 depoimentos fictícios com visual moderno. Chamada para Ação (CTA) Título: "Pronto para encontrar seu próximo imóvel?" Botão WhatsApp grande. Rodapé Dados: Osmar Soares CRECI 224077 WhatsApp: (18) 99717-2911 Links rápidos:
+Início
+Imóveis
+Sobre
+Contato Funcionalidades JavaScript
+Menu mobile
+Scroll suave
+Botão flutuante WhatsApp
+Animações ao rolar a página
+Efeito de destaque nos cards
+Botão "Voltar ao topo" Conversão Adicionar diversos CTAs durante a página. Todos os botões de contato devem apontar para: https://wa.me/5518997172911 Resultado Esperado Gerar os arquivos completos:
+index.html
+style.css
+script.js Com visual profissional, moderno, elegante, rápido e preparado para SEO local e geração de leads imobiliários.
